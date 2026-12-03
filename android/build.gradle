@@ -1,0 +1,6 @@
+// Applied by NitroUI to the app's native runtime library (see `nitro-ui prepare`).
+// Generated Kotlin bindings are added through nitrogen/generated/android/NitroBiometrics+autolinking.gradle.
+dependencies {
+  implementation("androidx.biometric:biometric:1.1.0")
+  implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+}

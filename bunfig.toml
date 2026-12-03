@@ -1,0 +1,3 @@
+[test]
+# Installs an in-memory NitroModulesProxy before nitro-core is imported.
+preload = ["./test/setup.ts"]

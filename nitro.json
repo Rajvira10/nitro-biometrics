@@ -1,0 +1,21 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": [
+    "biometrics"
+  ],
+  "apple": {
+    "moduleName": "NitroBiometrics"
+  },
+  "android": {
+    "namespace": [
+      "biometrics"
+    ],
+    "cxxLibName": "NitroBiometrics"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}
