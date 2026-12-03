@@ -1,6 +1,6 @@
 # nitro-biometrics
 
-[![npm](https://img.shields.io/npm/v/nitro-biometrics?color=4F8CFF)](https://www.npmjs.com/package/nitro-biometrics)
+[![CI](https://github.com/Rajvira10/nitro-biometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/Rajvira10/nitro-biometrics/actions/workflows/ci.yml)
 [![NitroUI](https://img.shields.io/badge/NitroUI-0.3.0-111?logo=react)](https://github.com/margelo/nitro-ui)
 [![Nitro](https://img.shields.io/badge/nitro--core-1.0.0--alpha.137-111)](https://nitro.margelo.com)
 ![Platforms](https://img.shields.io/badge/platforms-iOS%2016%2B%20%7C%20Android%208%2B-3DDC97)
